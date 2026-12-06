@@ -1,0 +1,31 @@
+[project]
+name = "lilt"
+version = "0.1.0"
+description = "Lilt — 一个安静的本地音乐播放器"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6==6.12.1",
+    "mutagen>=1.47",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.6",
+    "pytest>=8.0",
+]
+build = [
+    "pyinstaller>=6.22",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+exclude = [".venv", ".tmp", "ref", "build", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

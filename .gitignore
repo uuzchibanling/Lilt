@@ -1,0 +1,47 @@
+# 虚拟环境
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+pytest-of-*/
+.coverage
+htmlcov/
+
+# 打包产物
+build/
+dist/
+*.spec
+
+# 本地资料 / 测试音乐（不提交）
+ref/
+music-test/
+.tmp/
+data/
+backups/
+*.mp3
+*.flac
+*.m4a
+*.wav
+*.ogg
+*.opus
+
+# 构建 / 分发包
+release/
+*.7z
+*.rar
+*.zip
+
+# 系统与编辑器
+Thumbs.db
+Desktop.ini
+*.lnk
+.env
+.env.*
+.idea/
+.vscode/
+*.log

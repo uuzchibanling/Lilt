@@ -1,0 +1,469 @@
+/* Lilt · 主题
+ * 深色石墨底 + 薄荷绿强调；圆角、细描边、半透明层叠。
+ */
+
+QWidget {
+    color: $text;
+    font-family: "Segoe UI", "Microsoft YaHei UI", sans-serif;
+    font-size: 12px;
+}
+
+QToolTip {
+    background-color: $surface2;
+    color: $text;
+    border: 1px solid rgba(255, 255, 255, 10%);
+    padding: 4px 8px;
+    font-size: 11px;
+}
+
+/* ── 标题栏 ─────────────────────────────────────────── */
+
+QFrame#titleBar {
+    background: transparent;
+    border: none;
+}
+
+QLabel#appTitle {
+    color: rgba(255, 255, 255, 55%);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0px;
+}
+
+QPushButton#winBtn {
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+}
+
+QPushButton#winBtn:hover {
+    background-color: rgba(255, 255, 255, 6%);
+}
+
+QPushButton#winBtnClose {
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+}
+
+QPushButton#winBtnClose:hover {
+    background-color: rgba(251, 113, 133, 18%);
+}
+
+/* ── 右侧悬浮工具栏 ─────────────────────────────────── */
+
+QWidget#dock {
+    background-color: #0E1015;
+    border: 1px solid rgba(255, 255, 255, 12%);
+    border-radius: 18px;
+}
+
+QPushButton#dockBtn {
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+}
+
+QPushButton#dockBtn:hover {
+    background-color: rgba(255, 255, 255, 6%);
+}
+
+QPushButton#dockBtn[active="true"] {
+    background-color: rgba(154, 230, 180, 8%);
+}
+
+QPushButton#dockBtnFav {
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+}
+
+QPushButton#dockBtnFav:hover {
+    background-color: rgba(255, 255, 255, 6%);
+}
+
+QPushButton#dockBtnFav[active="true"] {
+    background-color: rgba(251, 113, 133, 8%);
+}
+
+/* ── 浮层 ───────────────────────────────────────────── */
+
+QFrame#popover {
+    background-color: #0E1015;
+    border: 1px solid rgba(255, 255, 255, 12%);
+    border-radius: 16px;
+}
+
+QFrame#searchPanel {
+    background: transparent;
+    border: none;
+}
+
+QLineEdit#dockSearch {
+    background-color: #0E1015;
+    border: 1px solid rgba(255, 255, 255, 10%);
+    border-radius: 10px;
+    padding: 0px 10px;
+    font-size: 12px;
+    color: $text;
+    selection-background-color: rgba(154, 230, 180, 25%);
+}
+
+QLineEdit#dockSearch:focus {
+    border: 1px solid rgba(255, 255, 255, 12%);
+}
+
+QPushButton#sortOption {
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 10px;
+    text-align: left;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 75%);
+}
+
+QPushButton#sortOption:hover {
+    background-color: rgba(255, 255, 255, 6%);
+}
+
+QPushButton#sortOption[active="true"] {
+    color: $accent;
+    background-color: rgba(255, 255, 255, 5%);
+}
+
+QPushButton#menuChip {
+    background-color: rgba(255, 255, 255, 4%);
+    border: 1px solid rgba(255, 255, 255, 7%);
+    border-radius: 6px;
+    padding: 0px 6px;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 60%);
+}
+
+QPushButton#menuChip:hover {
+    background-color: rgba(255, 255, 255, 9%);
+    color: $text;
+}
+
+QPushButton#menuChip:disabled {
+    color: rgba(255, 255, 255, 30%);
+}
+
+QFrame#queueRow {
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+}
+
+QFrame#queueRow:hover {
+    background-color: rgba(255, 255, 255, 6%);
+}
+
+QFrame#queueRow[active="true"] {
+    background-color: rgba(255, 255, 255, 5%);
+}
+
+QLabel#queueTitle {
+    color: rgba(255, 255, 255, 82%);
+    font-size: 12px;
+}
+
+QLabel#queueTitle[active="true"] {
+    color: $accent;
+}
+
+QLabel#queueTime {
+    color: rgba(255, 255, 255, 38%);
+    font-size: 10px;
+}
+
+QScrollArea#queueScroll {
+    background: transparent;
+    border: none;
+}
+
+QScrollArea#queueScroll > QWidget > QWidget {
+    background: transparent;
+}
+
+QWidget#queueRows {
+    background: transparent;
+}
+
+QFrame#folderRow {
+    background-color: rgba(255, 255, 255, 3%);
+    border: 1px solid rgba(255, 255, 255, 5%);
+    border-radius: 8px;
+}
+
+QLabel#folderPath {
+    color: rgba(255, 255, 255, 70%);
+    font-size: 12px;
+}
+
+QPushButton#removeFolder {
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 35%);
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 6px;
+}
+
+QPushButton#removeFolder:hover {
+    color: $rose;
+    background-color: rgba(251, 113, 133, 10%);
+}
+
+QLabel#settingsStat {
+    color: rgba(255, 255, 255, 30%);
+    font-size: 11px;
+}
+
+QLabel#panelTitle {
+    color: rgba(255, 255, 255, 85%);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* ── 悬浮播放坞 ─────────────────────────────────────── */
+
+QFrame#playerDock {
+    background: transparent;
+    border: none;
+    border-radius: 20px;
+}
+
+QLabel#coverArt {
+    background-color: $surface2;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 10%);
+}
+
+QLabel#trackTitle {
+    color: $text;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+QLabel#trackArtist {
+    color: rgba(255, 255, 255, 45%);
+    font-size: 11px;
+}
+
+QPushButton#playerIcon {
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+}
+
+QPushButton#playerIcon:hover {
+    background-color: rgba(255, 255, 255, 6%);
+}
+
+QPushButton#playBtn {
+    background-color: $accent;
+    border: none;
+    border-radius: 9px;
+}
+
+QPushButton#playBtn:hover {
+    background-color: $accent_hover;
+}
+
+QPushButton#playBtn:disabled {
+    background-color: rgba(255, 255, 255, 8%);
+}
+
+QLabel#timeLabel {
+    color: rgba(255, 255, 255, 40%);
+    font-size: 11px;
+}
+
+QSlider#seek {
+    min-height: 16px;
+}
+
+QSlider#seek::groove:horizontal {
+    height: 3px;
+    background-color: rgba(255, 255, 255, 10%);
+    border-radius: 2px;
+}
+
+QSlider#seek::sub-page:horizontal {
+    background-color: $accent;
+    border-radius: 2px;
+}
+
+QSlider#seek::handle:horizontal {
+    width: 8px;
+    height: 8px;
+    margin: -2.5px 0px;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+}
+
+QSlider#seek::handle:horizontal:hover {
+    background-color: $accent;
+}
+
+QSlider#seek:disabled::groove:horizontal {
+    background-color: rgba(255, 255, 255, 6%);
+}
+
+QSlider#seek:disabled::sub-page:horizontal {
+    background-color: transparent;
+}
+
+QSlider#seek:disabled::handle:horizontal {
+    background-color: transparent;
+}
+
+QFrame#volumePopup {
+    background: transparent;
+    border: none;
+}
+
+QSlider#volume::groove:horizontal {
+    height: 3px;
+    background-color: rgba(255, 255, 255, 14%);
+    border-radius: 2px;
+}
+
+QSlider#volume::sub-page:horizontal {
+    background-color: $accent;
+    border-radius: 2px;
+}
+
+QSlider#volume::handle:horizontal {
+    width: 8px;
+    height: 8px;
+    margin: -3px 0px;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+}
+
+/* ── 列表 / 网格 ────────────────────────────────────── */
+
+QListView#trackGrid,
+QListView#trackList {
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+QListView#trackGrid::item,
+QListView#trackList::item {
+    border: none;
+    padding: 0px;
+}
+
+/* ── 空状态 ─────────────────────────────────────────── */
+
+QFrame#emptyIconBox {
+    background-color: rgba(255, 255, 255, 4%);
+    border: 1px solid rgba(255, 255, 255, 6%);
+    border-radius: 14px;
+}
+
+QLabel#emptyTitle {
+    color: rgba(255, 255, 255, 65%);
+    font-size: 13px;
+}
+
+QLabel#emptyText {
+    color: rgba(255, 255, 255, 35%);
+    font-size: 12px;
+}
+
+QPushButton#primary {
+    background-color: $accent;
+    color: $accent_ink;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+QPushButton#primary:hover {
+    background-color: $accent_hover;
+}
+
+QPushButton#ghost {
+    background-color: rgba(255, 255, 255, 6%);
+    color: rgba(255, 255, 255, 80%);
+    border: none;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 12px;
+}
+
+QPushButton#ghost:hover {
+    background-color: rgba(255, 255, 255, 10%);
+    color: #FFFFFF;
+}
+
+/* ── 提示 ───────────────────────────────────────────── */
+
+QLabel#toast {
+    background-color: $surface2;
+    border: 1px solid rgba(255, 255, 255, 10%);
+    border-radius: 10px;
+    padding: 8px 14px;
+    color: $text;
+    font-size: 12px;
+}
+
+/* ── 滚动条 ─────────────────────────────────────────── */
+
+QScrollBar:vertical {
+    background: transparent;
+    width: 5px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: rgba(255, 255, 255, 8%);
+    min-height: 40px;
+    border-radius: 2px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: rgba(255, 255, 255, 18%);
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+    background: transparent;
+}
+
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: transparent;
+}
+
+QScrollBar:horizontal {
+    background: transparent;
+    height: 5px;
+    margin: 0px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: rgba(255, 255, 255, 8%);
+    min-width: 40px;
+    border-radius: 2px;
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal {
+    width: 0px;
+    background: transparent;
+}
+
+QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:horizontal {
+    background: transparent;
+}
